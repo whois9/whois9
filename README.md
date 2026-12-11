@@ -6,7 +6,7 @@ Whois9 answers one question: **who holds this domain?**
 
 Every registrable public suffix is held by a different — and mutually distrusting — party. For that delegation model to work, holders must be publicly discoverable. Whois9 surfaces the holder by querying each registry's **own RDAP service** (RFC 9082/9083) straight from the visitor's browser.
 
-- 🌐 **Service**: [whois9.dev](https://whois9.dev/) · [About](https://whois9.dev/about.html)
+- 🌐 **Service**: [whois9.dev](https://whois9.org/) · [About](https://whois9.org/about.html)
 - 📦 **Code & registry list**: [whois9/list](https://github.com/whois9/list)
 
 ## How it works
